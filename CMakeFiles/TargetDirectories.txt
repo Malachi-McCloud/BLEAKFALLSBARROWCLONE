@@ -1,0 +1,3 @@
+/Users/malachimccloud/BleakFallsBarrowClone/build/CMakeFiles/BleakFallsBarrowClone.dir
+/Users/malachimccloud/BleakFallsBarrowClone/build/CMakeFiles/edit_cache.dir
+/Users/malachimccloud/BleakFallsBarrowClone/build/CMakeFiles/rebuild_cache.dir
